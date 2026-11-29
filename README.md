@@ -37,22 +37,22 @@ Total: **2,491** lines of code across **55** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 345 · **Forks**: 25 · **Open issues**: 9 · **Contributors**: 6
+- **Stars**: 345 · **Forks**: 26 · **Open issues**: 9 · **Contributors**: 6
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 60 · **Open PRs**: 0 · **Closed issues**: 9 · **Open issues**: 0 · **Commits**: 288
+- **Releases**: 21 · **Merged PRs**: 60 · **Open PRs**: 1 · **Closed issues**: 9 · **Open issues**: 0 · **Commits**: 288
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 7 | 0 | 0 | 0 | 12 |
-| last60d | 2026-09-29 | 1 | 8 | 0 | 0 | 0 | 14 |
-| 90d | 2026-08-30 | 1 | 8 | 0 | 0 | 0 | 14 |
-| last180d | 2026-06-01 | 1 | 8 | 0 | 0 | 0 | 14 |
-| 360d | 2025-12-03 | 1 | 9 | 0 | 0 | 0 | 15 |
-| last720d | 2024-12-08 | 1 | 9 | 0 | 1 | 0 | 25 |
+| 30d | 2026-10-30 | 1 | 7 | 1 | 0 | 0 | 12 |
+| last60d | 2026-09-30 | 1 | 8 | 1 | 0 | 0 | 14 |
+| 90d | 2026-08-31 | 1 | 8 | 1 | 0 | 0 | 14 |
+| last180d | 2026-06-02 | 1 | 8 | 1 | 0 | 0 | 14 |
+| 360d | 2025-12-04 | 1 | 9 | 1 | 0 | 0 | 15 |
+| last720d | 2024-12-09 | 1 | 9 | 1 | 1 | 0 | 25 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for Neo-cowsay lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:55:42Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:46:03Z._
