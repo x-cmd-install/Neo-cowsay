@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 36969620,
       "digest": "sha256:02efbd3ba66d1abec54701868623395a589e1cece9ba20a20ccc62b4043136e5",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-01T02:03:08Z",
       "updated_at": "2026-12-01T02:03:09Z",
       "browser_download_url": "https://github.com/Code-Hex/Neo-cowsay/releases/download/v2.1.1/cowsay_2.1.1_Linux_arm64.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 38752619,
       "digest": "sha256:a8c12ee4b0c1ae52a76f7b58a734717f06bfd423a483a22f6dbb0efd44953d5e",
-      "download_count": 12,
+      "download_count": 15,
       "created_at": "2026-12-01T02:03:06Z",
       "updated_at": "2026-12-01T02:03:07Z",
       "browser_download_url": "https://github.com/Code-Hex/Neo-cowsay/releases/download/v2.1.1/cowsay_2.1.1_Linux_x86_64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 37592483,
       "digest": "sha256:2b6fa4bf7c3e7f6174a831d1b9ac99af61f75146941dbcacb5f37f0f9f789596",
-      "download_count": 17,
+      "download_count": 21,
       "created_at": "2026-12-01T02:03:08Z",
       "updated_at": "2026-12-01T02:03:09Z",
       "browser_download_url": "https://github.com/Code-Hex/Neo-cowsay/releases/download/v2.1.1/cowsay_2.1.1_macOS_arm64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 38784605,
       "digest": "sha256:101e828ac68320d45c124ed0e803dbf3d2f6aea2acd89ff3168d3c6e9a11eb3c",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-01T02:03:06Z",
       "updated_at": "2026-12-01T02:03:08Z",
       "browser_download_url": "https://github.com/Code-Hex/Neo-cowsay/releases/download/v2.1.1/cowsay_2.1.1_macOS_x86_64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 36560952,
       "digest": "sha256:c7ff634d6a03123bc7b02135e9355854632c64cc67769fc4bd766cb5d9aba5fd",
-      "download_count": 30,
+      "download_count": 37,
       "created_at": "2026-12-01T02:03:06Z",
       "updated_at": "2026-12-01T02:03:07Z",
       "browser_download_url": "https://github.com/Code-Hex/Neo-cowsay/releases/download/v2.1.1/cowsay_2.1.1_Windows_arm64.zip"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 38398233,
       "digest": "sha256:d6a9c1d77920833657130576532787976e641b82f6d1e57341b56cad752b8356",
-      "download_count": 111,
+      "download_count": 149,
       "created_at": "2026-12-01T02:03:06Z",
       "updated_at": "2026-12-01T02:03:08Z",
       "browser_download_url": "https://github.com/Code-Hex/Neo-cowsay/releases/download/v2.1.1/cowsay_2.1.1_Windows_x86_64.zip"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 1183,
       "digest": "sha256:c842ba6a0b82ac2f531156c7a2f7681d89287905868059e971b7570a6bc84493",
-      "download_count": 94,
+      "download_count": 133,
       "created_at": "2026-12-01T02:03:11Z",
       "updated_at": "2026-12-01T02:03:12Z",
       "browser_download_url": "https://github.com/Code-Hex/Neo-cowsay/releases/download/v2.1.1/cowsay_checksums.txt"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 39748579,
       "digest": "sha256:9e182d4f5eaca6c75d9d91f01d09e67fe50eff6bfb96fd5f40de55c34e4d6dc3",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-01T02:03:09Z",
       "updated_at": "2026-12-01T02:03:10Z",
       "browser_download_url": "https://github.com/Code-Hex/Neo-cowsay/releases/download/v2.1.1/Neo-cowsay_2.1.1_linux_amd64.apk"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 38758954,
       "digest": "sha256:b693d9d49eb6380de081da7f279a418034c9631ecd8f5b426c737b3e12328a50",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-01T02:03:10Z",
       "updated_at": "2026-12-01T02:03:12Z",
       "browser_download_url": "https://github.com/Code-Hex/Neo-cowsay/releases/download/v2.1.1/Neo-cowsay_2.1.1_linux_amd64.deb"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 39385443,
       "digest": "sha256:466f9961b2c738dc9aa3ae1a5f6708ee3352d82bfa1debaad2b3229d57481169",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-01T02:03:10Z",
       "updated_at": "2026-12-01T02:03:11Z",
       "browser_download_url": "https://github.com/Code-Hex/Neo-cowsay/releases/download/v2.1.1/Neo-cowsay_2.1.1_linux_amd64.rpm"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 37940731,
       "digest": "sha256:d9fe2ddd18d96668f179903791fd1c573ee84073686e712b933daaba24f3a059",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-01T02:03:09Z",
       "updated_at": "2026-12-01T02:03:11Z",
       "browser_download_url": "https://github.com/Code-Hex/Neo-cowsay/releases/download/v2.1.1/Neo-cowsay_2.1.1_linux_arm64.apk"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 36961354,
       "digest": "sha256:27f4b81482a84219d45ffe4337cf512a35d96c6cfff5468996bfbd914e09a144",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-01T02:03:11Z",
       "updated_at": "2026-12-01T02:03:12Z",
       "browser_download_url": "https://github.com/Code-Hex/Neo-cowsay/releases/download/v2.1.1/Neo-cowsay_2.1.1_linux_arm64.deb"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 37544502,
       "digest": "sha256:7da6a1b7afaeacedcb1e2f894011b42af361ecb616692689c424910420e594d2",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-01T02:03:10Z",
       "updated_at": "2026-12-01T02:03:11Z",
       "browser_download_url": "https://github.com/Code-Hex/Neo-cowsay/releases/download/v2.1.1/Neo-cowsay_2.1.1_linux_arm64.rpm"
