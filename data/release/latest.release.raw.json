@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 38752619,
       "digest": "sha256:a8c12ee4b0c1ae52a76f7b58a734717f06bfd423a483a22f6dbb0efd44953d5e",
-      "download_count": 15,
+      "download_count": 16,
       "created_at": "2026-12-01T02:03:06Z",
       "updated_at": "2026-12-01T02:03:07Z",
       "browser_download_url": "https://github.com/Code-Hex/Neo-cowsay/releases/download/v2.1.1/cowsay_2.1.1_Linux_x86_64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 37592483,
       "digest": "sha256:2b6fa4bf7c3e7f6174a831d1b9ac99af61f75146941dbcacb5f37f0f9f789596",
-      "download_count": 21,
+      "download_count": 24,
       "created_at": "2026-12-01T02:03:08Z",
       "updated_at": "2026-12-01T02:03:09Z",
       "browser_download_url": "https://github.com/Code-Hex/Neo-cowsay/releases/download/v2.1.1/cowsay_2.1.1_macOS_arm64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 36560952,
       "digest": "sha256:c7ff634d6a03123bc7b02135e9355854632c64cc67769fc4bd766cb5d9aba5fd",
-      "download_count": 37,
+      "download_count": 42,
       "created_at": "2026-12-01T02:03:06Z",
       "updated_at": "2026-12-01T02:03:07Z",
       "browser_download_url": "https://github.com/Code-Hex/Neo-cowsay/releases/download/v2.1.1/cowsay_2.1.1_Windows_arm64.zip"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 38398233,
       "digest": "sha256:d6a9c1d77920833657130576532787976e641b82f6d1e57341b56cad752b8356",
-      "download_count": 149,
+      "download_count": 173,
       "created_at": "2026-12-01T02:03:06Z",
       "updated_at": "2026-12-01T02:03:08Z",
       "browser_download_url": "https://github.com/Code-Hex/Neo-cowsay/releases/download/v2.1.1/cowsay_2.1.1_Windows_x86_64.zip"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 1183,
       "digest": "sha256:c842ba6a0b82ac2f531156c7a2f7681d89287905868059e971b7570a6bc84493",
-      "download_count": 133,
+      "download_count": 215,
       "created_at": "2026-12-01T02:03:11Z",
       "updated_at": "2026-12-01T02:03:12Z",
       "browser_download_url": "https://github.com/Code-Hex/Neo-cowsay/releases/download/v2.1.1/cowsay_checksums.txt"
