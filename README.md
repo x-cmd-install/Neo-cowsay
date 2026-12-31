@@ -47,12 +47,12 @@ Total: **2,491** lines of code across **55** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-31 | 2 | 10 | 2 | 0 | 0 | 17 |
-| 90d | 2026-10-01 | 2 | 11 | 2 | 0 | 0 | 19 |
-| last180d | 2026-07-03 | 2 | 11 | 2 | 0 | 0 | 19 |
-| 360d | 2026-01-04 | 2 | 11 | 2 | 0 | 0 | 19 |
-| last720d | 2025-01-09 | 2 | 12 | 2 | 0 | 0 | 34 |
+| 30d | 2026-12-01 | 1 | 0 | 2 | 0 | 0 | 0 |
+| last60d | 2026-11-01 | 2 | 10 | 2 | 0 | 0 | 17 |
+| 90d | 2026-10-02 | 2 | 11 | 2 | 0 | 0 | 19 |
+| last180d | 2026-07-04 | 2 | 11 | 2 | 0 | 0 | 19 |
+| 360d | 2026-01-05 | 2 | 11 | 2 | 0 | 0 | 19 |
+| last720d | 2025-01-10 | 2 | 12 | 2 | 0 | 0 | 34 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for Neo-cowsay lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:09:34Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:12:05Z._
